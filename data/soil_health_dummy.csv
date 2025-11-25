@@ -1,0 +1,13 @@
+SHC_ID,Mandal,Village,Farmer_Name,Survey_No,Lat,Lon,Crop,N (kg/ha),P (kg/ha),K (kg/ha),pH,OC (%),Zn (ppm),B (ppm),Fe (ppm),Mn (ppm)
+SHC001,Mylavaram,Chandrala,Ramesh,112/3,16.7802,80.6121,Paddy,180,22,135,7.1,0.45,0.52,0.36,3.1,4.2
+SHC002,Mylavaram,Chandrala,Suresh,118/1,16.782,80.6105,Maize,95,15,120,6.5,0.6,0.48,0.4,3.4,4.5
+SHC003,Mylavaram,Chandrala,Naresh,120/2,16.7812,80.6132,Bengal Gram,65,12,90,7.3,0.35,0.5,0.38,3,4.3
+SHC004,Tiruvuru,Gannavaram,Raju,77/1,16.9311,80.6197,Paddy,140,18,110,6.9,0.5,0.46,0.34,2.8,4
+SHC005,Tiruvuru,Gannavaram,Balaiah,79/1,16.9303,80.6208,Cotton,70,10,85,7.5,0.32,0.42,0.3,2.7,3.9
+SHC006,Tiruvuru,Gannavaram,Shivaji,80/3,16.932,80.6221,Maize,110,16,140,6.8,0.58,0.5,0.37,3.2,4.1
+SHC007,Agiripalli,Kanchikacherla,Gopi,55/2,16.6599,80.6033,Paddy,150,20,145,6.7,0.55,0.51,0.35,2.9,4.4
+SHC008,Agiripalli,Kanchikacherla,Radha,54/1,16.6611,80.605,Groundnut,85,14,100,7.2,0.4,0.49,0.33,2.6,3.7
+SHC009,Agiripalli,Kanchikacherla,Prasad,56/3,16.6603,80.6042,Sugarcane,160,25,160,6.6,0.65,0.47,0.31,3.3,4.6
+SHC010,Mylavaram,Chandrala,Kiran,122/1,16.7807,80.614,Paddy,130,17,115,6.8,0.52,0.45,0.32,2.9,3.8
+SHC011,Tiruvuru,Gannavaram,Lalitha,81/2,16.9319,80.6214,Red Gram,60,11,80,7.4,0.34,0.41,0.29,2.5,3.6
+SHC012,Agiripalli,Kanchikacherla,Sita,57/1,16.662,80.6047,Paddy,155,23,150,6.5,0.57,0.5,0.36,3.4,4.5
